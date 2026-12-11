@@ -1,31 +1,55 @@
+<div align="center">
+
 # eco-utilities-analytics-engine
 
-A streaming analytics engine that computes reproducible aggregates with bounded windows.
+**ECO-SYS | Utilities Analytics Engine**
 
-## Domain
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine/blob/main/LICENSE)
+[![Technology: Go](https://img.shields.io/badge/Technology-Go-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine)
 
-This repository implements utility operations behavior around meters and utility-reading records.
+</div>
 
-## Run
+---
+
+## Overview
+
+**eco-utilities-analytics-engine** is the ECO-SYS project for analytics and insights. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
+
+## Project layout
+
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Go**.
 
 ```powershell
-go run ./cmd/demo
-```
-
-## Validate
-
-```powershell
-gofmt -w .
-go vet ./...
 go test ./...
-go build ./...
 ```
 
-## Architecture
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-- Typed domain model
-- Explicit validation and invariants
-- Deterministic core logic
-- Command-line demonstration
-- Unit tests
-- GitHub Actions CI
+## ECO-SYS integration
+
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
+
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-utilities-analytics-engine/blob/main/LICENSE)
+
+</div>
