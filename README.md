@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🗃️ 📊 📈 🧰 🫒 🦒 Utilities Analytics Engine
+## 🗃️ Utilities Analytics Engine
 
-**About:** ECO-SYS Utilities project focused on analytics, maintained in a dedicated repository.
+**About 📊:** ECO-SYS Utilities project focused on analytics, 📈 maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-analytics-engine/](https://simoouahbighalinoa.github.io/eco-utilities-analytics-engine/)
+🧰 **Website:** [https://simoouahbighalinoa.github.io/eco-utilities-analytics-engine/](https://simoouahbighalinoa.github.io/eco-utilities-analytics-engine/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🫒:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦒 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
